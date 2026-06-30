@@ -1,0 +1,18 @@
+fastapi
+uvicorn
+
+sqlalchemy
+pymysql
+
+pydantic
+pydantic-settings
+email-validator
+
+python-jose
+cryptography
+passlib[bcrypt]
+
+python-multipart
+python-dotenv  
+
+slowapi  # For rate limit

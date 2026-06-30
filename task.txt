@@ -1,0 +1,108 @@
+auth/service.py
+role/service.py
+restaurant/service.py
+table/service.py
+menu/service.py
+order/service.py
+
+
+
+kitchen/service.py
+billing/service.py
+
+
+inventory/service.py
+report/service.py
+notification/service.py
+audit/service.py
+
+
+
+
+
+Authentication (4)
+Register
+Login
+Refresh Token
+Logout
+
+
+Role Management (5)
+Create Role
+Update Role
+Delete Role
+Get All Roles
+Assign Role to User
+
+
+Restaurant Management (4)
+Create Restaurant
+Update Restaurant
+Delete Restaurant
+Get Restaurant Details
+
+
+Table Management (5)
+Add Table
+Update Table
+Delete Table
+View Table Status
+Reserve Table
+
+
+Menu Management (6)
+Add Category
+Add Menu Item
+Update Menu Item
+Delete Menu Item
+Upload Menu Image
+Get Menu
+
+
+Order Management (5)
+Create Order
+Update Order
+Cancel Order
+View Order
+Order History
+
+
+Kitchen Management (4)
+View Pending Orders
+Update Order Status
+Ready for Delivery
+Completed Orders
+
+
+Billing (4)
+Generate Bill
+Apply Tax
+Apply Discount
+Payment Status
+
+
+Inventory (5)
+Add Ingredient
+Update Ingredient
+Delete Ingredient
+Stock In/Out
+Low Stock Alert
+
+
+Reports (4)
+Daily Sales
+Top Selling Items
+Revenue Report
+Order Statistics
+
+
+Notifications (3)
+Order Confirmation
+Order Ready
+Table Reservation Confirmation
+
+
+Audit Logs (3)
+Track Login
+Order Updates
+Billing/Menu Activities
